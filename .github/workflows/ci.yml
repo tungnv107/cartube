@@ -17,7 +17,9 @@ jobs:
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: '17'}
       - uses: android-actions/setup-android@v3
-      - run: sdkmanager 'platforms;android-36' 'build-tools;35.0.0'
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: false
       - run: chmod +x apps/android/gradlew
       - working-directory: apps/android
         run: ./gradlew :core-model:test :core-safety:test :android-auto-adapter:test :app-mobile:assembleDebug :app-automotive-video:assembleDebug :app-mobile:lintDebug :app-automotive-video:lintDebug
