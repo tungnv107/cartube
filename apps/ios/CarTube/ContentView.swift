@@ -88,7 +88,22 @@ struct ContentView: View {
         case "favorites", "recent":
             let items=page=="favorites" ? store.library.bookmarks:store.library.history
             if items.isEmpty {Text(t("Chưa có nội dung.","No items yet."));Spacer()}
-            else {List(items){item in VStack(alignment:.leading) {Button(item.title){navigate(item.url)};Text(item.url).font(.caption).lineLimit(1)}.swipeActions {if page=="favorites" {Button(t("Xóa","Delete"),role:.destructive){store.delete(item)}}}.listStyle(.plain)}
+            else {
+                List(items) { item in
+                    VStack(alignment: .leading) {
+                        Button(item.title) { navigate(item.url) }
+                        Text(item.url).font(.caption).lineLimit(1)
+                    }
+                    .swipeActions {
+                        if page == "favorites" {
+                            Button(t("Xóa", "Delete"), role: .destructive) {
+                                store.delete(item)
+                            }
+                        }
+                    }
+                }
+                .listStyle(.plain)
+            }
         case "settings":
             Form {
                 Picker(t("Ngôn ngữ","Language"),selection:$language){Text("Tiếng Việt").tag("vi");Text("English").tag("en")}
