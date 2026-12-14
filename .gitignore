@@ -1,0 +1,25 @@
+.tools/
+.research/
+.gradle/
+**/.gradle/
+**/build/
+**/local.properties
+**/xcuserdata/
+**/DerivedData/
+.DS_Store
+*.jks
+*.keystore
+*.mobileprovision
+*.p12
+.env
+.env.local
+apps/ios/Config/Signing.xcconfig
+node_modules/
+artifacts/
+
+# Machine-specific diagnostics; reviewed build/test evidence stays versioned.
+/evidence/*emulator*.log
+/evidence/gradle-*.log
+/evidence/sdk-install.log
+/evidence/source-verification.log
+/evidence/mobile-test-now.*

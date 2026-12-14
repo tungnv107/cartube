@@ -1,0 +1,17 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema","$id":"https://cartube.local/contracts/domain.schema.json",
+ "$defs":{
+  "VideoSource":{"enum":["YouTube","Licensed"]},
+  "VideoItem":{"type":"object","required":["id","source","url","title"],"properties":{"id":{"type":"string"},"source":{"$ref":"#/$defs/VideoSource"},"url":{"type":"string","format":"uri"},"title":{"type":"string"}}},
+  "Bookmark":{"type":"object","required":["url","title","createdAt"],"properties":{"url":{"type":"string","format":"uri"},"title":{"type":"string"},"createdAt":{"type":"integer"}}},
+  "WatchHistory":{"type":"object","required":["url","title","visitedAt"],"properties":{"url":{"type":"string"},"title":{"type":"string"},"visitedAt":{"type":"integer"}}},
+  "BrowserTab":{"type":"object","required":["id","url"],"properties":{"id":{"type":"string"},"url":{"type":"string","format":"uri"}}},
+  "UserSettings":{"type":"object","properties":{"language":{"enum":["vi","en"]},"theme":{"enum":["system","dark","light"]}}},
+  "CarCapability":{"enum":["Supported","Unsupported","Unknown"]},
+  "PlaybackRestriction":{"enum":["Permitted","Restricted","Unknown"]},
+  "PlaybackDecision":{"type":"object","required":["allowed","reason"],"properties":{"allowed":{"type":"boolean"},"reason":{"type":"string"}}},
+  "PlaybackSession":{"type":"object","required":["generation","surface"],"properties":{"generation":{"type":"integer","minimum":0},"surface":{"enum":["Phone","CarPlay","AndroidAuto","AAOS"]}}},
+  "PlaybackError":{"type":"object","required":["code","name"],"properties":{"code":{"type":"integer"},"name":{"type":"string"}}},
+  "PlayerMessage":{"type":"object","additionalProperties":false,"required":["version","session","type","value"],"properties":{"version":{"const":1},"session":{"type":"string","format":"uuid"},"type":{"enum":["ready","state","error","networkError","autoplayBlocked"]},"value":{"type":["integer","null"]}}}
+ }
+}

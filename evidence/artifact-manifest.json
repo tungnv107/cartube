@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "kind": "development-debug",
+  "releaseReady": false,
+  "packagedAt": "2026-12-14T01:43:53.513Z",
+  "verification": "See docs/TEST_MATRIX.md. Emulator results are not stock-device or Mazda certification.",
+  "artifacts": [
+    {
+      "platform": "mobile",
+      "file": "CarTube-mobile-0.1.0-debug.apk",
+      "bytes": 35919497,
+      "sha256": "c592f938bffd8e13145d793804213f63ccbb3ba86142add8e9f21c91d6eb2f9f",
+      "source": "apps/android/app-mobile/build/outputs/apk/debug/app-mobile-debug.apk",
+      "builtAt": "2026-12-14T01:40:16.570Z"
+    },
+    {
+      "platform": "aaos",
+      "file": "CarTube-aaos-0.1.0-debug.apk",
+      "bytes": 34902616,
+      "sha256": "1fef34d42b75dca555eae9615a5f5f652a18ea19a2a1c28d00e9e9efbdc388be",
+      "source": "apps/android/app-automotive-video/build/outputs/apk/debug/app-automotive-video-debug.apk",
+      "builtAt": "2026-12-14T01:42:57.541Z"
+    }
+  ]
+}

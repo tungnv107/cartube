@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.cartube.mobile.MobileSmokeTest" tests="2" failures="0" errors="0" skipped="0" time="12.364" timestamp="2026-12-14T01:42:18" hostname="localhost">
+  <properties>
+    <property name="device" value="CarTubePhone(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app-mobile" />
+  </properties>
+  <testcase name="shareYouTubeCreatesTrustedPlayerAndBackgroundDestroysWebView" classname="com.cartube.mobile.MobileSmokeTest" time="7.049" />
+  <testcase name="httpsBrowserLoadsActualPageAndTabSwitchDisposesPreviousWebView" classname="com.cartube.mobile.MobileSmokeTest" time="4.169" />
+</testsuite>

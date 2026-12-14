@@ -1,0 +1,254 @@
+Downloading https://services.gradle.org/distributions/gradle-8.13-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+> Task :ui:preBuild UP-TO-DATE
+> Task :core-player:preBuild UP-TO-DATE
+> Task :app-mobile:preBuild UP-TO-DATE
+> Task :android-auto-adapter:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app-automotive-video:preBuild UP-TO-DATE
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-safety:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-model:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app-automotive-video:preDebugBuild UP-TO-DATE
+> Task :app-mobile:preDebugBuild UP-TO-DATE
+> Task :ui:preDebugBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-player:preDebugBuild UP-TO-DATE
+> Task :app-automotive-video:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app-mobile:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app-automotive-video:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app-mobile:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :android-auto-adapter:processResources NO-SOURCE
+> Task :android-auto-adapter:processTestResources NO-SOURCE
+> Task :app-automotive-video:generateDebugResValues
+> Task :app-mobile:generateDebugResValues
+> Task :core-player:processDebugNavigationResources
+> Task :ui:processDebugNavigationResources
+> Task :ui:writeDebugAarMetadata
+> Task :app-mobile:generateDebugResources
+> Task :app-automotive-video:generateDebugResources
+> Task :core-data:processDebugNavigationResources
+> Task :core-player:writeDebugAarMetadata
+> Task :core-data:writeDebugAarMetadata
+> Task :core-player:generateDebugResValues
+> Task :core-data:generateDebugResValues
+> Task :ui:generateDebugResValues
+> Task :core-player:generateDebugResources
+> Task :ui:generateDebugResources
+> Task :core-data:generateDebugResources
+> Task :app-mobile:packageDebugResources
+> Task :core-data:packageDebugResources
+> Task :app-automotive-video:packageDebugResources
+> Task :core-player:packageDebugResources
+> Task :core-player:extractDeepLinksDebug
+> Task :core-data:extractDeepLinksDebug
+> Task :ui:packageDebugResources
+> Task :ui:extractDeepLinksDebug
+> Task :core-data:processDebugManifest
+> Task :ui:processDebugManifest
+> Task :core-player:processDebugManifest
+> Task :core-player:compileDebugLibraryResources
+> Task :core-data:compileDebugLibraryResources
+> Task :ui:compileDebugLibraryResources
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-player:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-player:javaPreCompileDebug
+> Task :ui:javaPreCompileDebug
+> Task :core-data:javaPreCompileDebug
+> Task :core-data:parseDebugLocalResources
+> Task :ui:parseDebugLocalResources
+> Task :core-player:parseDebugLocalResources
+> Task :ui:mergeDebugShaders
+> Task :core-player:mergeDebugShaders
+> Task :core-data:mergeDebugShaders
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-player:compileDebugShaders NO-SOURCE
+> Task :ui:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-player:generateDebugAssets UP-TO-DATE
+> Task :ui:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAssets
+> Task :ui:mergeDebugAssets
+> Task :ui:mergeDebugJniLibFolders
+> Task :core-data:mergeDebugJniLibFolders
+> Task :ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:preDebugAndroidTestBuild UP-TO-DATE
+> Task :ui:copyDebugJniLibsProjectOnly
+> Task :ui:generateDebugRFile
+> Task :core-data:copyDebugJniLibsProjectOnly
+> Task :core-player:generateDebugRFile
+> Task :core-data:generateDebugRFile
+> Task :core-player:mergeDebugAssets
+> Task :core-player:mergeDebugJniLibFolders
+> Task :core-player:mergeDebugNativeLibs NO-SOURCE
+> Task :core-player:copyDebugJniLibsProjectOnly
+> Task :core-data:processDebugAndroidTestNavigationResources
+> Task :core-data:checkDebugAndroidTestAarMetadata
+> Task :core-data:generateDebugAndroidTestResValues
+> Task :core-data:compileDebugAndroidTestNavigationResources
+> Task :core-data:mapDebugAndroidTestSourceSetPaths
+> Task :core-data:generateDebugAndroidTestResources
+> Task :core-data:mergeDebugAndroidTestResources
+> Task :core-data:processDebugAndroidTestManifest
+> Task :core-data:javaPreCompileDebugAndroidTest
+> Task :core-data:mergeDebugAndroidTestShaders
+> Task :core-data:compileDebugAndroidTestShaders NO-SOURCE
+> Task :core-data:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :core-player:stripDebugDebugSymbols NO-SOURCE
+> Task :core-player:checkDebugAarMetadata
+> Task :core-player:copyDebugJniLibsProjectAndLocalJars
+> Task :core-player:extractDeepLinksForAarDebug
+> Task :core-data:mergeDebugAndroidTestAssets
+> Task :core-player:prepareDebugArtProfile
+> Task :core-data:compressDebugAndroidTestAssets
+> Task :core-player:prepareLintJarForPublish
+> Task :core-data:desugarDebugAndroidTestFileDependencies
+> Task :core-player:writeDebugLintModelMetadata
+> Task :core-player:extractProguardFiles
+> Task :core-player:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-player:generateDebugAndroidTestResValues
+> Task :core-player:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestJniLibFolders
+> Task :core-data:checkDebugAndroidTestDuplicateClasses
+> Task :core-safety:processResources NO-SOURCE
+> Task :core-model:processResources NO-SOURCE
+> Task :core-safety:processTestResources NO-SOURCE
+> Task :core-model:processTestResources NO-SOURCE
+> Task :core-data:processDebugAndroidTestResources
+> Task :core-data:validateSigningDebugAndroidTest
+> Task :core-data:writeDebugAndroidTestSigningConfigVersions
+> Task :core-data:checkDebugAarMetadata
+> Task :core-data:stripDebugDebugSymbols NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectAndLocalJars
+> Task :core-data:extractDeepLinksForAarDebug
+> Task :core-data:prepareDebugArtProfile
+> Task :core-data:prepareLintJarForPublish
+> Task :core-data:writeDebugLintModelMetadata
+> Task :core-data:extractProguardFiles
+> Task :core-data:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-safety:compileKotlin
+> Task :core-safety:compileJava NO-SOURCE
+> Task :core-safety:classes UP-TO-DATE
+> Task :core-data:mergeExtDexDebugAndroidTest
+> Task :core-safety:jar
+> Task :core-model:compileKotlin
+> Task :core-model:compileJava NO-SOURCE
+> Task :core-model:classes UP-TO-DATE
+> Task :core-model:jar
+> Task :app-mobile:checkDebugAarMetadata
+> Task :app-automotive-video:checkDebugAarMetadata
+> Task :core-model:compileTestKotlin
+> Task :core-model:compileTestJava NO-SOURCE
+> Task :core-model:testClasses UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :core-data:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :android-auto-adapter:compileKotlin
+> Task :android-auto-adapter:compileJava NO-SOURCE
+> Task :android-auto-adapter:classes UP-TO-DATE
+> Task :core-safety:compileTestKotlin
+> Task :core-safety:compileTestJava NO-SOURCE
+> Task :core-safety:testClasses UP-TO-DATE
+> Task :android-auto-adapter:jar
+> Task :ui:checkDebugAarMetadata
+> Task :core-model:test
+> Task :core-safety:test
+> Task :core-data:compileDebugKotlin
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:processDebugJavaRes
+> Task :core-data:bundleLibRuntimeToJarDebug
+> Task :core-data:bundleLibCompileToJarDebug
+> Task :core-data:bundleLibRuntimeToDirDebug
+> Task :android-auto-adapter:compileTestKotlin
+> Task :android-auto-adapter:compileTestJava NO-SOURCE
+> Task :android-auto-adapter:testClasses UP-TO-DATE
+> Task :android-auto-adapter:test
+> Task :ui:stripDebugDebugSymbols NO-SOURCE
+> Task :ui:extractDeepLinksForAarDebug
+> Task :ui:prepareDebugArtProfile
+> Task :ui:writeDebugLintModelMetadata
+> Task :ui:extractProguardFiles
+> Task :ui:preDebugAndroidTestBuild UP-TO-DATE
+> Task :ui:generateDebugAndroidTestResValues
+> Task :ui:preDebugUnitTestBuild UP-TO-DATE
+> Task :ui:prepareLintJarForPublish
+> Task :ui:copyDebugJniLibsProjectAndLocalJars
+> Task :app-automotive-video:processDebugNavigationResources
+> Task :app-mobile:processDebugNavigationResources
+> Task :app-automotive-video:compileDebugNavigationResources
+> Task :app-mobile:compileDebugNavigationResources
+> Task :app-automotive-video:mapDebugSourceSetPaths
+> Task :app-mobile:mapDebugSourceSetPaths
+> Task :core-player:compileDebugKotlin
+> Task :core-player:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-player:bundleLibCompileToJarDebug
+> Task :core-player:processDebugJavaRes
+> Task :core-player:bundleLibRuntimeToJarDebug
+> Task :core-player:bundleLibRuntimeToDirDebug
+> Task :app-mobile:createDebugCompatibleScreenManifests
+> Task :app-mobile:extractDeepLinksDebug
+> Task :app-mobile:parseDebugLocalResources
+> Task :app-automotive-video:createDebugCompatibleScreenManifests
+> Task :app-automotive-video:parseDebugLocalResources
+> Task :app-automotive-video:extractDeepLinksDebug
+> Task :app-automotive-video:mergeDebugResources
+> Task :app-mobile:mergeDebugResources
+> Task :app-automotive-video:processDebugMainManifest
+> Task :app-mobile:processDebugMainManifest
+> Task :app-automotive-video:processDebugManifest
+> Task :app-mobile:processDebugManifest
+> Task :app-automotive-video:javaPreCompileDebug
+> Task :app-mobile:javaPreCompileDebug
+> Task :app-mobile:mergeDebugShaders
+> Task :app-automotive-video:mergeDebugShaders
+> Task :app-mobile:compileDebugShaders NO-SOURCE
+> Task :app-mobile:generateDebugAssets UP-TO-DATE
+> Task :app-automotive-video:compileDebugShaders NO-SOURCE
+> Task :app-automotive-video:generateDebugAssets UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAssets
+> Task :app-mobile:mergeDebugAssets
+> Task :app-automotive-video:desugarDebugFileDependencies
+> Task :app-mobile:desugarDebugFileDependencies
+> Task :app-mobile:compressDebugAssets
+> Task :app-automotive-video:compressDebugAssets
+> Task :app-mobile:mergeDebugJniLibFolders
+> Task :app-automotive-video:mergeDebugJniLibFolders
+> Task :app-automotive-video:checkDebugDuplicateClasses
+> Task :app-mobile:checkDebugDuplicateClasses
+> Task :app-automotive-video:mergeDebugNativeLibs
+
+> Task :ui:compileDebugKotlin
+e: file:///D:/Projects/CarTube/apps/android/ui/src/main/kotlin/com/cartube/ui/CarTubeActivity.kt:13:61 Platform declaration clash: The following declarations have the same JVM signature (setRestriction(Lcom/cartube/safety/Restriction;)V):
+    fun `<set-restriction>`(`<set-?>`: Restriction): Unit defined in com.cartube.ui.CarTubeActivity
+    fun setRestriction(value: Restriction): Unit defined in com.cartube.ui.CarTubeActivity
+e: file:///D:/Projects/CarTube/apps/android/ui/src/main/kotlin/com/cartube/ui/CarTubeActivity.kt:21:5 Platform declaration clash: The following declarations have the same JVM signature (setRestriction(Lcom/cartube/safety/Restriction;)V):
+    fun `<set-restriction>`(`<set-?>`: Restriction): Unit defined in com.cartube.ui.CarTubeActivity
+    fun setRestriction(value: Restriction): Unit defined in com.cartube.ui.CarTubeActivity
+
+> Task :app-mobile:mergeDebugNativeLibs
+> Task :ui:compileDebugKotlin FAILED
+> Task :app-mobile:processDebugManifestForPackage
+> Task :app-automotive-video:processDebugManifestForPackage
+> Task :core-data:extractDebugAnnotations
+> Task :app-mobile:mergeExtDexDebug
+> Task :core-player:extractDebugAnnotations
+> Task :app-automotive-video:mergeExtDexDebug
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':ui:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+158 actionable tasks: 158 executed
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2m 15s

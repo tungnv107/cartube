@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cartube.model.UrlsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-14T00:50:22.889Z" hostname="TTCNTT-TUNGNV" time="0.074">
+  <properties/>
+  <testcase name="errors" classname="com.cartube.model.UrlsTest" time="0.003"/>
+  <testcase name="acceptsOfficialFormsAndDropsTracking" classname="com.cartube.model.UrlsTest" time="0.067"/>
+  <testcase name="rejectsSpoofedHostsAndAmbiguity" classname="com.cartube.model.UrlsTest" time="0.002"/>
+  <testcase name="playlistAndEncoding" classname="com.cartube.model.UrlsTest" time="0.0"/>
+  <testcase name="browserSecurity" classname="com.cartube.model.UrlsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

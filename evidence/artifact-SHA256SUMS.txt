@@ -1,0 +1,2 @@
+c592f938bffd8e13145d793804213f63ccbb3ba86142add8e9f21c91d6eb2f9f  CarTube-mobile-0.1.0-debug.apk
+1fef34d42b75dca555eae9615a5f5f652a18ea19a2a1c28d00e9e9efbdc388be  CarTube-aaos-0.1.0-debug.apk

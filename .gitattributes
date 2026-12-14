@@ -1,0 +1,10 @@
+* text=auto
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.mp4 binary
+*.jar binary
+# Preserve captured tool output and Markdown's intentional hard line breaks.
+evidence/** -whitespace
+*.md whitespace=-blank-at-eol

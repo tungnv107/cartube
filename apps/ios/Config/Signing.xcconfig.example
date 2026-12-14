@@ -1,0 +1,4 @@
+// Copy to ignored Signing.xcconfig only after Apple grants the matching entitlement.
+DEVELOPMENT_TEAM = YOUR_APPROVED_TEAM_ID
+// CarPlay target only. Never attach the entitlement to an unapproved profile.
+CARTUBE_CARPLAY_ENTITLEMENTS = /absolute/path/to/Apple-approved.entitlements

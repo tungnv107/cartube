@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.cartube.automotive/.AutomotiveActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.cartube.automotive/.AutomotiveActivity
+TotalTime: 1338
+WaitTime: 1340
+Complete

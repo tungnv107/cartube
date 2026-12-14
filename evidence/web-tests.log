@@ -1,0 +1,21 @@
+
+> cartube-workspace@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ official wrapper never autoplays and retains provider controls (1.5485ms)
+✔ restriction before asynchronous API ready cannot create player (1.3402ms)
+✔ hidden player is destroyed and never automatically resumes (0.7387ms)
+✔ late buffering callback cannot continue after cancellation (0.7324ms)
+✔ provider error and autoplay blocked are forwarded with session (0.8518ms)
+✔ invalid IDs are rejected before network player initialization (2.3163ms)
+✔ playlist is passed through official list parameters (0.9428ms)
+✔ generated native player templates match shared source (1.0844ms)
+✔ domain contract contains every required boundary (0.3839ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1128.0713

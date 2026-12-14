@@ -1,0 +1,122 @@
+[
+  {
+    "name": "android-parked",
+    "url": "https://developer.android.com/training/cars/parked",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "3e79cf7ff18508185e7868dde59a72c52b63da76333465a658cc9078b0c1fa6f",
+    "bytes": 286111
+  },
+  {
+    "name": "android-auto",
+    "url": "https://developer.android.com/training/cars/parked/auto",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "503c55e913e0020b3cf814f0377d49efb57c597e4aeee59ab9cc1a955cbbc8b7",
+    "bytes": 292909
+  },
+  {
+    "name": "aaos",
+    "url": "https://developer.android.com/training/cars/parked/automotive-os",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "a5ccdfb70d3ab2fe13fbf2cf810cd4b23093939c8da1a9b272c4fef443f4f973",
+    "bytes": 311320
+  },
+  {
+    "name": "aaos-video",
+    "url": "https://developer.android.com/training/cars/parked/video",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "a999c69c3c3c2919fdd7eecb58d99c9646ab4e001d7194e6fe566679a7aaa3da",
+    "bytes": 293062
+  },
+  {
+    "name": "car-quality",
+    "url": "https://developer.android.com/docs/quality-guidelines/car-app-quality",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "d129dbeb8f759756d591f399ca01c0100822b70454347cdfa0a6b254c96c3be1",
+    "bytes": 365497
+  },
+  {
+    "name": "ux-restrictions",
+    "url": "https://developer.android.com/reference/android/car/drivingstate/CarUxRestrictionsManager",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "d1e5126f259c9ae02a1c3aa96725314345a4a158c452de36dcc86243004049a1",
+    "bytes": 299151
+  },
+  {
+    "name": "apple-carplay",
+    "url": "https://developer.apple.com/carplay/",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "154037578c0005703d9a098d1fff28fae6572e63ed911f9022cde6e63d3fa2a0",
+    "bytes": 115757
+  },
+  {
+    "name": "apple-wwdc26",
+    "url": "https://developer.apple.com/videos/play/wwdc2026/212/",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "918e2ec32fe77b31dc59f290c9106b308eb33d8b968544f6330c8fb6dd5bc66b",
+    "bytes": 150246
+  },
+  {
+    "name": "apple-video-entitlement",
+    "url": "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.carplay-video.json",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "9b142c04c446bc13ea4b4f8ea92bd9950ae8a15aa1d50a2d1560dd9f8d22d63d",
+    "bytes": 17439
+  },
+  {
+    "name": "apple-video-capability",
+    "url": "https://developer.apple.com/tutorials/data/documentation/carplay/cpsessionconfiguration/supportsvideoplayback.json",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "6d2760a4b2e17c3f86f4ad26febfc76946035e2274a8de812e067dfe7d7b1dfa",
+    "bytes": 13720
+  },
+  {
+    "name": "apple-playback",
+    "url": "https://developer.apple.com/tutorials/data/documentation/carplay/cpplaybackconfiguration.json",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "5b335c8e5a8e49181b811716e7fcadbc339d85a8b97cbd32e8f6af214b1860d6",
+    "bytes": 35957
+  },
+  {
+    "name": "youtube-iframe",
+    "url": "https://developers.google.com/youtube/iframe_api_reference",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "7fbe92ca3458cac432f4363b0ad6ae49ae1329292d4db176e40aafeae668bc7b",
+    "bytes": 274145
+  },
+  {
+    "name": "youtube-policy",
+    "url": "https://developers.google.com/youtube/terms/developer-policies",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "570748343b420accd67d9c00a288c7660a15781274846b9ae34dbb6665cc9ea6",
+    "bytes": 201861
+  },
+  {
+    "name": "youtube-minimum",
+    "url": "https://developers.google.com/youtube/terms/required-minimum-functionality",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "49d3a78f3352bf6e9f577d2b4e722fa8a7ced8ee5e587a54b0e9cfd9109af460",
+    "bytes": 150962
+  },
+  {
+    "name": "agp",
+    "url": "https://developer.android.com/build/releases/past-releases/agp-8-13-0-release-notes",
+    "httpStatus": 200,
+    "observedDate": "2026-12-14",
+    "sha256": "9c708c1e5e93ac7d18f4e855c5deaedc7a6a991b493fd24f59f0cb5d7090d6a4",
+    "bytes": 276014
+  }
+]

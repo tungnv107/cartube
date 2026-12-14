@@ -1,0 +1,226 @@
+> Task :core-model:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-model:compileKotlin UP-TO-DATE
+> Task :core-model:compileJava NO-SOURCE
+> Task :core-model:processResources NO-SOURCE
+> Task :core-model:classes UP-TO-DATE
+> Task :core-model:jar UP-TO-DATE
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-data:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResources UP-TO-DATE
+> Task :core-data:packageDebugResources UP-TO-DATE
+> Task :core-data:processDebugNavigationResources UP-TO-DATE
+> Task :core-data:parseDebugLocalResources UP-TO-DATE
+> Task :core-data:generateDebugRFile UP-TO-DATE
+> Task :core-data:compileDebugKotlin UP-TO-DATE
+> Task :core-data:javaPreCompileDebug UP-TO-DATE
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-data:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-data:writeDebugAarMetadata UP-TO-DATE
+> Task :core-data:checkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :core-data:processDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :core-data:compileDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :core-data:compileDebugLibraryResources UP-TO-DATE
+> Task :core-data:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-data:mapDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :core-data:generateDebugAndroidTestResources UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestResources UP-TO-DATE
+> Task :core-data:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:processDebugManifest UP-TO-DATE
+> Task :core-data:processDebugAndroidTestManifest UP-TO-DATE
+> Task :core-data:processDebugAndroidTestResources UP-TO-DATE
+> Task :core-data:compileDebugAndroidTestKotlin UP-TO-DATE
+> Task :core-data:javaPreCompileDebugAndroidTest UP-TO-DATE
+> Task :core-data:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :core-data:mergeDebugAndroidTestShaders UP-TO-DATE
+> Task :core-data:compileDebugAndroidTestShaders NO-SOURCE
+> Task :core-data:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :core-data:mergeDebugShaders UP-TO-DATE
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestAssets UP-TO-DATE
+> Task :core-data:compressDebugAndroidTestAssets UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-data:desugarDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :core-data:dexBuilderDebugAndroidTest UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :core-data:processDebugAndroidTestJavaRes UP-TO-DATE
+> Task :core-data:processDebugJavaRes UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestJavaResource UP-TO-DATE
+> Task :core-data:checkDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :core-data:mergeExtDexDebugAndroidTest UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core-data:mergeProjectDexDebugAndroidTest UP-TO-DATE
+> Task :core-data:mergeLibDexDebugAndroidTest UP-TO-DATE
+> Task :core-data:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :core-data:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :core-data:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :core-data:validateSigningDebugAndroidTest UP-TO-DATE
+> Task :core-data:writeDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :core-data:packageDebugAndroidTest UP-TO-DATE
+> Task :core-data:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+
+> Task :core-data:connectedDebugAndroidTest
+Starting 1 tests on CarTubeAAOS(AVD) - 16
+
+Finished 1 tests on CarTubeAAOS(AVD) - 16
+
+> Task :core-safety:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-safety:compileKotlin UP-TO-DATE
+> Task :core-safety:compileJava NO-SOURCE
+> Task :core-safety:processResources NO-SOURCE
+> Task :core-safety:classes UP-TO-DATE
+> Task :core-safety:jar UP-TO-DATE
+> Task :app-automotive-video:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app-automotive-video:preBuild UP-TO-DATE
+> Task :app-automotive-video:preDebugBuild UP-TO-DATE
+> Task :core-player:preBuild UP-TO-DATE
+> Task :core-player:preDebugBuild UP-TO-DATE
+> Task :core-player:writeDebugAarMetadata UP-TO-DATE
+> Task :ui:preBuild UP-TO-DATE
+> Task :ui:preDebugBuild UP-TO-DATE
+> Task :ui:writeDebugAarMetadata UP-TO-DATE
+> Task :app-automotive-video:checkDebugAarMetadata UP-TO-DATE
+> Task :core-player:processDebugNavigationResources UP-TO-DATE
+> Task :ui:processDebugNavigationResources UP-TO-DATE
+> Task :app-automotive-video:processDebugNavigationResources UP-TO-DATE
+> Task :app-automotive-video:compileDebugNavigationResources UP-TO-DATE
+> Task :app-automotive-video:generateDebugResValues UP-TO-DATE
+> Task :core-player:generateDebugResValues UP-TO-DATE
+> Task :core-player:generateDebugResources UP-TO-DATE
+> Task :core-player:packageDebugResources UP-TO-DATE
+> Task :ui:generateDebugResValues UP-TO-DATE
+> Task :ui:generateDebugResources UP-TO-DATE
+> Task :ui:packageDebugResources UP-TO-DATE
+> Task :app-automotive-video:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app-automotive-video:generateDebugResources UP-TO-DATE
+> Task :app-automotive-video:mergeDebugResources UP-TO-DATE
+> Task :app-automotive-video:packageDebugResources UP-TO-DATE
+> Task :app-automotive-video:parseDebugLocalResources UP-TO-DATE
+> Task :app-automotive-video:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app-automotive-video:extractDeepLinksDebug UP-TO-DATE
+> Task :core-player:extractDeepLinksDebug UP-TO-DATE
+> Task :core-player:processDebugManifest UP-TO-DATE
+> Task :ui:extractDeepLinksDebug UP-TO-DATE
+> Task :ui:processDebugManifest UP-TO-DATE
+> Task :app-automotive-video:processDebugMainManifest UP-TO-DATE
+> Task :app-automotive-video:processDebugManifest UP-TO-DATE
+> Task :app-automotive-video:processDebugManifestForPackage UP-TO-DATE
+> Task :core-player:compileDebugLibraryResources UP-TO-DATE
+> Task :core-player:parseDebugLocalResources UP-TO-DATE
+> Task :core-player:generateDebugRFile UP-TO-DATE
+> Task :ui:compileDebugLibraryResources UP-TO-DATE
+> Task :ui:parseDebugLocalResources UP-TO-DATE
+> Task :ui:generateDebugRFile UP-TO-DATE
+> Task :app-automotive-video:processDebugResources UP-TO-DATE
+> Task :core-player:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-player:compileDebugKotlin UP-TO-DATE
+> Task :core-player:javaPreCompileDebug UP-TO-DATE
+> Task :core-player:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-player:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :android-auto-adapter:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :android-auto-adapter:compileKotlin UP-TO-DATE
+> Task :android-auto-adapter:compileJava NO-SOURCE
+> Task :android-auto-adapter:processResources NO-SOURCE
+> Task :android-auto-adapter:classes UP-TO-DATE
+> Task :android-auto-adapter:jar UP-TO-DATE
+> Task :ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :ui:javaPreCompileDebug UP-TO-DATE
+> Task :app-automotive-video:javaPreCompileDebug UP-TO-DATE
+> Task :app-automotive-video:preDebugAndroidTestBuild SKIPPED
+> Task :app-automotive-video:checkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app-automotive-video:processDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app-automotive-video:compileDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app-automotive-video:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :app-automotive-video:mapDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app-automotive-video:generateDebugAndroidTestResources UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestResources UP-TO-DATE
+> Task :app-automotive-video:processDebugAndroidTestManifest UP-TO-DATE
+> Task :app-automotive-video:processDebugAndroidTestResources UP-TO-DATE
+> Task :app-automotive-video:javaPreCompileDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:mergeDebugShaders UP-TO-DATE
+> Task :app-automotive-video:compileDebugShaders NO-SOURCE
+> Task :app-automotive-video:generateDebugAssets UP-TO-DATE
+> Task :core-player:mergeDebugShaders UP-TO-DATE
+> Task :core-player:compileDebugShaders NO-SOURCE
+> Task :core-player:generateDebugAssets UP-TO-DATE
+> Task :core-player:mergeDebugAssets UP-TO-DATE
+> Task :ui:mergeDebugShaders UP-TO-DATE
+> Task :ui:compileDebugShaders NO-SOURCE
+> Task :ui:generateDebugAssets UP-TO-DATE
+> Task :ui:mergeDebugAssets UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAssets UP-TO-DATE
+> Task :app-automotive-video:compressDebugAssets UP-TO-DATE
+> Task :core-player:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app-automotive-video:desugarDebugFileDependencies UP-TO-DATE
+> Task :core-player:processDebugJavaRes UP-TO-DATE
+> Task :app-automotive-video:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app-automotive-video:mergeExtDexDebug UP-TO-DATE
+> Task :core-player:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :app-automotive-video:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-player:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-player:mergeDebugNativeLibs NO-SOURCE
+> Task :core-player:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :ui:mergeDebugJniLibFolders UP-TO-DATE
+> Task :ui:mergeDebugNativeLibs NO-SOURCE
+> Task :ui:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :app-automotive-video:mergeDebugNativeLibs UP-TO-DATE
+> Task :app-automotive-video:stripDebugDebugSymbols UP-TO-DATE
+> Task :app-automotive-video:validateSigningDebug UP-TO-DATE
+> Task :app-automotive-video:writeDebugAppMetadata UP-TO-DATE
+> Task :app-automotive-video:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestShaders UP-TO-DATE
+> Task :app-automotive-video:compileDebugAndroidTestShaders NO-SOURCE
+> Task :app-automotive-video:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestAssets UP-TO-DATE
+> Task :app-automotive-video:compressDebugAndroidTestAssets UP-TO-DATE
+> Task :app-automotive-video:desugarDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app-automotive-video:checkDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app-automotive-video:mergeExtDexDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app-automotive-video:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app-automotive-video:validateSigningDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:writeDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :ui:compileDebugKotlin
+> Task :ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :ui:bundleLibCompileToJarDebug
+> Task :ui:bundleLibRuntimeToJarDebug
+> Task :app-automotive-video:compileDebugKotlin
+> Task :app-automotive-video:compileDebugJavaWithJavac NO-SOURCE
+> Task :app-automotive-video:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app-automotive-video:dexBuilderDebug UP-TO-DATE
+> Task :app-automotive-video:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app-automotive-video:processDebugJavaRes UP-TO-DATE
+> Task :ui:processDebugJavaRes UP-TO-DATE
+> Task :app-automotive-video:mergeDebugJavaResource UP-TO-DATE
+> Task :ui:bundleLibRuntimeToDirDebug
+> Task :app-automotive-video:compileDebugAndroidTestKotlin
+> Task :app-automotive-video:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :app-automotive-video:mergeProjectDexDebug UP-TO-DATE
+> Task :app-automotive-video:dexBuilderDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app-automotive-video:processDebugAndroidTestJavaRes UP-TO-DATE
+> Task :app-automotive-video:mergeDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app-automotive-video:mergeProjectDexDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:mergeLibDexDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:packageDebugAndroidTest UP-TO-DATE
+> Task :app-automotive-video:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+> Task :app-automotive-video:mergeLibDexDebug
+> Task :app-automotive-video:packageDebug
+> Task :app-automotive-video:createDebugApkListingFileRedirect UP-TO-DATE
+
+> Task :app-automotive-video:connectedDebugAndroidTest
+Starting 2 tests on CarTubeAAOS(AVD) - 16
+
+CarTubeAAOS(AVD) - 16 Tests 1/2 completed. (0 skipped) (0 failed)
+Finished 2 tests on CarTubeAAOS(AVD) - 16
+
+BUILD SUCCESSFUL in 54s
+162 actionable tasks: 10 executed, 152 up-to-date
