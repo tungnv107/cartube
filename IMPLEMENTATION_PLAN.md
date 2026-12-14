@@ -19,6 +19,8 @@ Trạng thái ghi theo evidence, không đồng nhất source/build với nghi�
 - [x] M6 source/unit: Android Auto unsupported adapter, no CAR_LAUNCHER, diagnostics và adapter test.
 - [ ] M6 DHU runtime acceptance.
 - [ ] M7: native build logs, tests, privacy/release docs; stock-device acceptance/signing.
+- [x] Chuẩn bị ký iPhone: phát hiện USB, CSR local, workflow archive/Ad Hoc và 4 test kiểm tra profile (fixtures tổng hợp).
+- [ ] iPhone IPA: Apple Distribution certificate + Ad Hoc profile, CI ký thật, cài USB và runtime acceptance.
 
 Ưu tiên: automotive spike trước phần UI mobile. Tiếp tục phần độc lập khi thiếu Mac/xe.
 Source đã push lên GitHub theo yêu cầu người dùng; chưa phát hành lên store/deploy hay đăng ký dịch vụ. Browser AAOS, metadata search và sync là P2.

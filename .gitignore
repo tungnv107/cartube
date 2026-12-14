@@ -11,6 +11,12 @@
 *.keystore
 *.mobileprovision
 *.p12
+*.p8
+*.key
+*.certSigningRequest
+__pycache__/
+*.pyc
+**/.build/
 .env
 .env.local
 apps/ios/Config/Signing.xcconfig

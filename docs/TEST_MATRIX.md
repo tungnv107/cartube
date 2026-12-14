@@ -23,6 +23,8 @@ Only observed results are PASS. AAOS runtime evidence below is from the official
 | SIGN-A | Delivered debug APK signature/integrity | PASS | evidence/mobile-apk-signature.txt, aaos-apk-signature.txt, artifact-manifest.json; development signing only |
 | IOS | Swift core tests + Mobile Xcode Simulator build, macOS CI | PASS | 4 tests, zero failures; arm64/x86_64 Simulator build; [CI run](https://github.com/tungnv107/cartube/actions/runs/49227008932), evidence/ios-ci-summary.log; no runtime/signing claim |
 | IOS-R | iOS Simulator UI/playback and physical iPhone installation | NOT RUN | CI compiled the app only; no signed IPA/TestFlight or iPhone runtime evidence |
+| IOS-SIGN-UNIT | Profile validation: expiry, app/team/device match, Ad Hoc-only, no CarPlay entitlement | PASS | 4 Python test methods with negative subcases; synthetic fixtures, not a real Apple signature verification |
+| IOS-USB | Connected physical iPhone metadata via existing Apple USB driver | PASS | iPhone15,3 / iOS 27.2.1 / build 24B156; UDID kept outside Git; does not prove app installation |
 | CP | CarPlay simulator + approved entitlement | BLOCKED | No Mac/Xcode27/entitlement/profile |
 | AIR | Authored AirPlay and separately YouTube Video in Car | BLOCKED | No compatible vehicle route proven; YouTube OFF |
 | VEH | Mazda CX-5 2024 stock + iOS 27.2.1 | BLOCKED | User reports hardware; not remotely accessible; Video in Car unknown |
