@@ -1,6 +1,6 @@
 # Build and release guide
 
-No push, deploy, store upload or production signing has been performed.
+Source has been pushed to https://github.com/tungnv107/cartube at the owner's request. No deploy, store upload or production signing has been performed.
 
 ## Android
 
@@ -31,6 +31,7 @@ swift test
 xcodebuild -project CarTube.xcodeproj -scheme Mobile -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
 ```
 Open CarTube.xcodeproj on Mac, set the real registered bundle ID/team, verify the app identity supplied to YouTube.
+The Mobile Simulator command and 4 Swift core tests passed on macOS GitHub Actions. A Simulator build cannot be installed on an iPhone.
 Mobile does not need CarPlay entitlement. For CarPlay, request Apple approval, supply a legitimate entitlement file
 and matching provisioning profile via `CARTUBE_CARPLAY_ENTITLEMENTS` build setting, then compile the CarPlay scheme.
 Never use `CarPlay.entitlements.example` to pretend approval was granted. Both native build and vehicle testing remain required.

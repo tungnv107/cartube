@@ -6,7 +6,8 @@ stock-vehicle product. No full milestone is accepted solely because source exist
 - Mazda CX-5 2024 OEM Video in Car support is unverified. A software app cannot promise to add it.
 - CarPlay YouTube/AirPlay is disabled; there is no approved entitlement/profile and no proven provider restriction signal.
 - CarPlay scheme currently shows capability/unsupported diagnostics, not the requested favorites/recent playable catalog.
-- iOS source and generated Xcode project have not been compiled on macOS. Windows has no Xcode or iOS simulator.
+- iOS Mobile Simulator compilation and 4 Swift core tests passed on macOS CI. iOS UI/playback runtime, signed iPhone installation and CarPlay compilation remain unverified.
+- iOS build reports deprecated UIScreen connection/enumeration APIs; migrate scene detection and verify route/scene transitions before release.
 - iOS share extension is not implemented; paste and custom `cartube://open?url=...` deep link are available in source.
 - Android Auto video/browser remains Unsupported despite an announced early-access beta.
 - One live YouTube sample played through the official iframe on AAOS and phone emulators; phone fullscreen

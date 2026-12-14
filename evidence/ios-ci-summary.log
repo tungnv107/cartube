@@ -1,0 +1,19 @@
+Source commit: 5627e8c59db3d3136e929b78c62d96b3d9f45854
+Run: https://github.com/tungnv107/cartube/actions/runs/49227008932
+Job: https://github.com/tungnv107/cartube/actions/runs/49227008932/job/151441706928
+Runner label: macos-latest
+Commands: swift test; xcodebuild -project CarTube.xcodeproj -scheme Mobile -sdk iphonesimulator -destination generic/platform=iOS Simulator CODE_SIGNING_ALLOWED=NO build
+Scope: compilation and core unit tests only; no simulator UI, iPhone runtime, signing or CarPlay test.
+2026-12-14T06:27:55.4921700Z 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+2026-12-14T06:27:55.4928210Z 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+2026-12-14T06:27:55.4930160Z Test Suite 'All tests' passed at 2026-12-14 06:27:55.357.
+2026-12-14T06:27:55.4931950Z 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.011 (0.020) seconds
+2026-12-14T06:28:56.6695520Z /Users/runner/work/cartube/cartube/apps/ios/CarTube/CarTubeApp.swift:27:78: warning: 'didConnectNotification' was deprecated in iOS 16.0: Use UISceneDelegate or related notifications to be informed of connecting scenes from other screens
+2026-12-14T06:28:56.6751170Z /Users/runner/work/cartube/cartube/apps/ios/CarTube/CarTubeApp.swift:28:78: warning: 'didDisconnectNotification' was deprecated in iOS 16.0: Use UISceneDelegate or related notifications to be informed of disconnecting scenes from other screens
+2026-12-14T06:28:56.6786310Z /Users/runner/work/cartube/cartube/apps/ios/CarTube/AppStore.swift:42:31: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+2026-12-14T06:28:59.4557920Z /Users/runner/work/cartube/cartube/apps/ios/CarTube/CarTubeApp.swift:27:78: warning: 'didConnectNotification' was deprecated in iOS 16.0: Use UISceneDelegate or related notifications to be informed of connecting scenes from other screens
+2026-12-14T06:28:59.4860210Z /Users/runner/work/cartube/cartube/apps/ios/CarTube/CarTubeApp.swift:28:78: warning: 'didDisconnectNotification' was deprecated in iOS 16.0: Use UISceneDelegate or related notifications to be informed of disconnecting scenes from other screens
+2026-12-14T06:28:59.5701840Z /Users/runner/work/cartube/cartube/apps/ios/CarTube/AppStore.swift:42:31: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+2026-12-14T06:29:02.0355400Z 2026-12-14 06:29:01.944 appintentsmetadataprocessor[5037:18695] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-12-14T06:29:02.3782150Z ** BUILD SUCCEEDED **
+Original CI log SHA-256: 8d6307d028e41fa38d85d8b735fb1859f76de6b5429da3b59cb5563e6e5ac64d

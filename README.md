@@ -13,7 +13,7 @@ Kiểm thử dừng khi bị hạn chế/chuyển nền, không tự phát lại
 Emulator điện thoại đã PASS nhận share link, yêu thích, tải HTTPS YouTube, chuyển/đóng tab, kích thước iframe và hủy WebView khi ra nền.
 Video mẫu YouTube đã phát thực, vào/thoát fullscreen và không tự resume sau khi ra nền.
 Đây không phải chứng nhận xe thật. [Báo cáo PoC và ảnh thực tế](docs/POC_RESULTS.md).
-iOS có SwiftUI source + Xcode project, nhưng chưa build trên Mac. CarPlay YouTube OFF;
+iOS Mobile đã build thành công cho Simulator và đạt 4 Swift core tests trên macOS CI; chưa kiểm thử runtime iPhone hoặc ký IPA/TestFlight. CarPlay YouTube OFF;
 Android Auto video Unsupported. Mazda CX-5 2024 màn hình nguyên bản + iOS 27.2.1 chưa được xác minh Video in Car.
 Xem [test matrix](docs/TEST_MATRIX.md), [compatibility](docs/STOCK_DEVICE_COMPATIBILITY.md) và [limitations](docs/KNOWN_LIMITATIONS.md).
 
@@ -65,3 +65,4 @@ Tài liệu chính: [Implementation plan](IMPLEMENTATION_PLAN.md), [architecture
 [platform feasibility](docs/PLATFORM_FEASIBILITY.md), [safety](docs/SAFETY_MODEL.md), [privacy](docs/API_AND_PRIVACY.md).
 CI chạy kiểm thử web/contracts, build/lint Android và build iOS Simulator khi push hoặc tạo pull request.
 Xem kết quả thực tế tại [GitHub Actions](https://github.com/tungnv107/cartube/actions); workflow không ký/phát hành iOS và không tự deploy sản phẩm.
+[Lần chạy đã xác minh](https://github.com/tungnv107/cartube/actions/runs/49227008932): cả ba job PASS, source commit `5627e8c`; [bằng chứng CI](evidence/github-ci.json).

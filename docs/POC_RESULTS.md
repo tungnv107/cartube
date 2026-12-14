@@ -50,7 +50,8 @@ Kiểm thử xác nhận trạng thái native player và việc giải phóng We
 ## Blocker của xe mục tiêu
 
 Người dùng cung cấp Mazda CX-5 2024 màn hình nguyên bản, iOS 27.2.1; chưa xác định Video in Car/AirPlay.
-Không có Mac/Xcode, provisioning CarPlay hay kết nối xe thật trong môi trường này.
+Máy local là Windows; iOS Mobile đã build cho Simulator và đạt 4 Swift core tests trên macOS GitHub Actions.
+Chưa có provisioning CarPlay, kiểm thử runtime iOS hay kết nối xe thật trong môi trường này.
 Apple Developer membership không tự cấp tính năng Video in Car cho head unit.
 APK AAOS không cài thành ứng dụng CarPlay và không biến Mazda Connect thành Android Automotive OS.
 

@@ -5,6 +5,7 @@ Only observed results are PASS. AAOS runtime evidence below is from the official
 | ID | Test / environment | Result | Evidence / command |
 |---|---|---|---|
 | BUILD-A | Android mobile + AAOS debug, Windows/JDK17/API36 | PASS | `scripts/build-android.ps1`, evidence/android-build.log |
+| CI | GitHub Actions contracts + Android tests/build/lint + iOS core/Simulator build | PASS | [Run 49227008932](https://github.com/tungnv107/cartube/actions/runs/49227008932), source commit `5627e8c`; evidence/github-ci.json; Android APK/report artifact uploaded |
 | UNIT-A | Kotlin parser/security/error mapper (5 tests) | PASS | core-model/build/test-results/test |
 | UNIT-S | Kotlin safety (4 tests; 576-row policy truth table, cancellation, unknown/restart) | PASS | core-safety/build/test-results/test |
 | UNIT-AA | Android Auto Unsupported (1 test) | PASS | android-auto-adapter/build/test-results/test |
@@ -20,7 +21,8 @@ Only observed results are PASS. AAOS runtime evidence below is from the official
 | UI-A | Settings, localization, large fonts, rotation, rotary/D-pad | NOT RUN | source present; full UI acceptance pending |
 | UI-SIZE | 800×480 / 1280×720 / 1920×1080 AAOS | PASS basic Home/player inspection; full accessibility QA pending | actual AVD display configurations; evidence/aaos-small-playing.png, aaos-youtube-playing.png, aaos-large-playing.png |
 | SIGN-A | Delivered debug APK signature/integrity | PASS | evidence/mobile-apk-signature.txt, aaos-apk-signature.txt, artifact-manifest.json; development signing only |
-| IOS | Swift unit tests/Xcode simulator build | BLOCKED | Windows host; no Xcode/Swift toolchain |
+| IOS | Swift core tests + Mobile Xcode Simulator build, macOS CI | PASS | 4 tests, zero failures; arm64/x86_64 Simulator build; [CI run](https://github.com/tungnv107/cartube/actions/runs/49227008932), evidence/ios-ci-summary.log; no runtime/signing claim |
+| IOS-R | iOS Simulator UI/playback and physical iPhone installation | NOT RUN | CI compiled the app only; no signed IPA/TestFlight or iPhone runtime evidence |
 | CP | CarPlay simulator + approved entitlement | BLOCKED | No Mac/Xcode27/entitlement/profile |
 | AIR | Authored AirPlay and separately YouTube Video in Car | BLOCKED | No compatible vehicle route proven; YouTube OFF |
 | VEH | Mazda CX-5 2024 stock + iOS 27.2.1 | BLOCKED | User reports hardware; not remotely accessible; Video in Car unknown |

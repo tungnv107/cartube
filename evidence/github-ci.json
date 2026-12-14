@@ -1,0 +1,42 @@
+{
+  "repository": "https://github.com/tungnv107/cartube",
+  "sourceCommit": "5627e8c59db3d3136e929b78c62d96b3d9f45854",
+  "runUrl": "https://github.com/tungnv107/cartube/actions/runs/49227008932",
+  "runId": 49227008932,
+  "conclusion": "success",
+  "observedAtUtc": "2026-12-14T06:31:35.0043120Z",
+  "jobs": [
+    {
+      "name": "ios-mobile",
+      "conclusion": "success",
+      "html_url": "https://github.com/tungnv107/cartube/actions/runs/49227008932/job/151441706928",
+      "started_at": "2026-12-14T06:26:33Z",
+      "completed_at": "2026-12-14T06:29:13Z"
+    },
+    {
+      "name": "contracts",
+      "conclusion": "success",
+      "html_url": "https://github.com/tungnv107/cartube/actions/runs/49227008932/job/151441707239",
+      "started_at": "2026-12-14T06:26:32Z",
+      "completed_at": "2026-12-14T06:26:38Z"
+    },
+    {
+      "name": "android",
+      "conclusion": "success",
+      "html_url": "https://github.com/tungnv107/cartube/actions/runs/49227008932/job/151441707262",
+      "started_at": "2026-12-14T06:26:32Z",
+      "completed_at": "2026-12-14T06:30:18Z"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16723596623,
+      "name": "android-debug-and-reports",
+      "size_in_bytes": 26484865,
+      "digest": "sha256:536e3506c816c08a4251f412db8f8471a0b7c0e9ed0855a6a25160a1b2481b79",
+      "expired": false,
+      "expires_at": "2027-03-14T06:26:30Z"
+    }
+  ],
+  "scope": "CI core tests and compilation/lint only. iOS Simulator UI, iPhone installation, signing and vehicle acceptance were not run."
+}

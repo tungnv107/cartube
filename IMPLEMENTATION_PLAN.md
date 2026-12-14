@@ -8,7 +8,7 @@ Trạng thái ghi theo evidence, không đồng nhất source/build với nghi�
 - [ ] M0: stock-vehicle acceptance (Mazda/AAOS hardware chưa xác minh).
 - [ ] M0: AirPlay Video in Car trên xe hỗ trợ, Apple entitlement/signing.
 - [x] M1 Android build/unit: domain, parser, persistence source, native projects, i18n, CI definition; 2 APK debug build.
-- [ ] M1 iOS: source/project ready; Mac build/Swift tests blocked, not accepted.
+- [x] M1 iOS build/unit: Mobile Simulator build và 4 Swift core tests PASS trên macOS GitHub Actions; iPhone runtime/signing chưa nghiệm thu.
 - [x] M2 Android emulator spike: actual YouTube IFrame playback on AAOS; phone share/favorite/lifecycle tests.
 - [ ] M2 complete: live negative-provider matrix, iPhone acceptance and iOS share extension.
 - [x] M3 Android emulator smoke: real HTTPS YouTube Terms page, tabs, navigation implementation, bridge separation.
@@ -21,4 +21,4 @@ Trạng thái ghi theo evidence, không đồng nhất source/build với nghi�
 - [ ] M7: native build logs, tests, privacy/release docs; stock-device acceptance/signing.
 
 Ưu tiên: automotive spike trước phần UI mobile. Tiếp tục phần độc lập khi thiếu Mac/xe.
-Không phát hành, đẩy Git hay đăng ký dịch vụ. Browser AAOS, metadata search và sync là P2.
+Source đã push lên GitHub theo yêu cầu người dùng; chưa phát hành lên store/deploy hay đăng ký dịch vụ. Browser AAOS, metadata search và sync là P2.
